@@ -1,6 +1,6 @@
 # Skills 安全分榜单
 
-> 由 skill-lint 自动扫描生成，最近一次：2026-11-30（真实结果，未做人工修饰）。
+> 由 skill-lint 自动扫描生成，最近一次：2026-12-07（真实结果，未做人工修饰）。
 > 分数不是给技能判死刑：F 分不代表它一定是恶意的，只代表它**想动的范围大**——安装前请逐条阅读报告。
 
 | 排名 | 技能 | 扫描路径 | 分数 | 等级 | 告警数 | 分布 | 说明 |
@@ -12,7 +12,7 @@
 | 5 | [elvarofficial/teardown](https://github.com/elvarofficial/teardown) | . | **58** | D | 7 | 🟡 7 medium | 把任意机器变成可拆解的 3D 模拟器 |
 | 6 | [TerminalSkills/skills](https://github.com/TerminalSkills/skills) | skills/context7 | **39** | F | 2 | 🔴 1 critical 🔵 1 low | 开源技能库：context7 文档查询 |
 | 7 | [SimoneAvogadro/android-reverse-engineering-skill](https://github.com/SimoneAvogadro/android-reverse-engineering-skill) | plugins/android-reverse-engineering/skills/android-reverse-engineering | **0** | F | 26 | 🟡 25 medium 🔵 1 low | Android 逆向分析辅助技能 |
-| 8 | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | . | **0** | F | 180 | 🔴 1 critical 🟠 4 high 🟡 131 medium 🔵 44 low | 把技术书籍 PDF 变成可学习的技能 |
+| 8 | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | . | **0** | F | 189 | 🔴 1 critical 🟠 4 high 🟡 140 medium 🔵 44 low | 把技术书籍 PDF 变成可学习的技能 |
 
 ## 如何上榜
 

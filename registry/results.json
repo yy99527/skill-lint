@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T15:07:59.353Z",
+  "generatedAt": "2026-12-07T14:58:19.724Z",
   "total": 8,
   "skills": [
     {
@@ -16,7 +16,7 @@
         "medium": 0,
         "low": 0
       },
-      "scannedAt": "2026-11-30T15:07:59.353Z"
+      "scannedAt": "2026-12-07T14:58:19.723Z"
     },
     {
       "name": "heydamir/unslop",
@@ -32,7 +32,7 @@
         "medium": 0,
         "low": 1
       },
-      "scannedAt": "2026-11-30T15:07:55.642Z"
+      "scannedAt": "2026-12-07T14:58:16.870Z"
     },
     {
       "name": "ognjengt/founder-skills",
@@ -48,7 +48,7 @@
         "medium": 0,
         "low": 1
       },
-      "scannedAt": "2026-11-30T15:07:56.168Z"
+      "scannedAt": "2026-12-07T14:58:17.125Z"
     },
     {
       "name": "tmchow/agent-skills",
@@ -64,7 +64,7 @@
         "medium": 0,
         "low": 1
       },
-      "scannedAt": "2026-11-30T15:07:58.585Z"
+      "scannedAt": "2026-12-07T14:58:19.210Z"
     },
     {
       "name": "elvarofficial/teardown",
@@ -80,7 +80,7 @@
         "medium": 7,
         "low": 0
       },
-      "scannedAt": "2026-11-30T15:07:55.349Z"
+      "scannedAt": "2026-12-07T14:58:16.635Z"
     },
     {
       "name": "TerminalSkills/skills",
@@ -96,7 +96,7 @@
         "medium": 0,
         "low": 1
       },
-      "scannedAt": "2026-11-30T15:07:58.283Z"
+      "scannedAt": "2026-12-07T14:58:18.987Z"
     },
     {
       "name": "SimoneAvogadro/android-reverse-engineering-skill",
@@ -112,7 +112,7 @@
         "medium": 25,
         "low": 1
       },
-      "scannedAt": "2026-11-30T15:07:56.534Z"
+      "scannedAt": "2026-12-07T14:58:17.340Z"
     },
     {
       "name": "virgiliojr94/book-to-skill",
@@ -121,14 +121,14 @@
       "note": "把技术书籍 PDF 变成可学习的技能",
       "score": 0,
       "grade": "F",
-      "findings": 180,
+      "findings": 189,
       "counts": {
         "critical": 1,
         "high": 4,
-        "medium": 131,
+        "medium": 140,
         "low": 44
       },
-      "scannedAt": "2026-11-30T15:07:59.007Z"
+      "scannedAt": "2026-12-07T14:58:19.523Z"
     }
   ],
   "failures": []
